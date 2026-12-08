@@ -1,0 +1,13 @@
+{
+  "name": "mi-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.0",
+    "axios": "^1.7.0",
+    "pino": "^1.4.0"
+  }
+}

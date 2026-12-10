@@ -1,0 +1,23 @@
+{
+  "name": "mi-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.0",
+    "node-webpmux": "^3.2.1",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "yt-search": "^2.13.1",
+    "ytdl-core": "^4.11.5"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@7.2.0": true,
+    "protobufjs@7.6.6": true
+  }
+}
